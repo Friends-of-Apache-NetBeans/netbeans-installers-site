@@ -65,6 +65,18 @@ header.navigation {
   .site-info, .site-subtitle {
     color: $white;
   }
+  .site-info {
+    display: flex;
+    align-items: center;
+    gap: 0.7em;
+  }
+  .site-logo {
+    flex: none;
+    height: 52px;
+    width: 52px;
+    margin: 0.5em 0;
+    filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.25));
+  }
   .site-eyebrow {
     display: block;
     text-align: left;

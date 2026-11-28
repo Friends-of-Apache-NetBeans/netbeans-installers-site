@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Friends of Apache NetBeans logo mark.
+
+    A circular emblem: a central "FoAN" monogram with the full name
+    "Friends of Apache NetBeans" curving around it. Uses the site's
+    blue-to-teal palette and is deliberately distinct from the Apache
+    NetBeans hexagon cube.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="512px" height="512px" viewBox="0 0 512 512" version="1.1"
+     font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title>Friends of Apache NetBeans Logo</title>
+  <description>Friends of Apache NetBeans Logo</description>
+
+  <defs>
+    <linearGradient id="foan-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1565c0"/>
+      <stop offset="0.5" stop-color="#1e88e5"/>
+      <stop offset="1" stop-color="#26a69a"/>
+    </linearGradient>
+    <!-- upper arc: text reads left-to-right over the top -->
+    <path id="arc-top" d="M 66,256 A 190,190 0 0 1 446,256" fill="none"/>
+    <!-- lower arc: text reads left-to-right along the bottom -->
+    <path id="arc-bottom" d="M 74,256 A 182,182 0 0 0 438,256" fill="none"/>
+  </defs>
+
+  <!-- badge -->
+  <circle cx="256" cy="256" r="250" fill="#FFFFFF"/>
+  <circle cx="256" cy="256" r="242" fill="none" stroke="url(#foan-grad)" stroke-width="10"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="url(#foan-grad)" stroke-width="6"/>
+
+  <!-- name curving around the emblem -->
+  <g fill="#1565c0" font-weight="700" letter-spacing="3" font-size="42">
+    <text text-anchor="middle">
+      <textPath href="#arc-top" startOffset="50%">FRIENDS OF APACHE</textPath>
+    </text>
+    <text text-anchor="middle">
+      <textPath href="#arc-bottom" startOffset="50%">NETBEANS</textPath>
+    </text>
+  </g>
+
+  <!-- side separators -->
+  <g fill="#26a69a">
+    <circle cx="256" cy="66" r="0"/>
+    <path d="M60,256 l14,-14 14,14 -14,14 Z"/>
+    <path d="M452,256 l-14,-14 -14,14 14,14 Z" transform="translate(0,0)"/>
+  </g>
+
+  <!-- central monogram -->
+  <circle cx="256" cy="256" r="132" fill="url(#foan-grad)"/>
+  <text x="256" y="256" text-anchor="middle" dominant-baseline="central"
+        fill="#FFFFFF" font-weight="700" font-size="92" letter-spacing="1">FoAN</text>
+</svg>
